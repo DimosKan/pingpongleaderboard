@@ -6,6 +6,10 @@
 
 ---
 
+## Schematics
+
+![Schematics](pictures/pingpongbreadboard_bb.png)
+
 ## Software Overview
 
 ###**Main Controller (Raspberry Pi Pico W)**
@@ -51,7 +55,7 @@
 |-----------|------|------------|-------|
 | Button | 2 | Input (with `INPUT_PULLUP`) | Grounded when pressed |
 | LED (optional) | 1 | Output | Blinks when signal sent |
-| VCC | — | 3.3 V | ⚠️ Do not exceed 3.3 V |
+| VCC | — | 3.3 V | Do not exceed 3.3 V |
 | GND | — | Ground | Common with button |
 | CH_PD (EN) | — | Pull HIGH to 3.3 V | Enables ESP module |
 
@@ -122,3 +126,6 @@ Always connect **all grounds together**.
 
 ---
 
+## Showcase Pictures
+
+![Showcase](pictures/4295dd31-0ba1-4770-a513-5647a113f443.jpg)
